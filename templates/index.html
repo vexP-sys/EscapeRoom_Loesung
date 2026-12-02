@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NoWayOut Escape Rooms</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <h1 id="title">Alle Escape Rooms</h1>
+
+    <div class="buttons">
+        <button id="allButton">Alle Räume</button>
+        <button id="horrorButton">Horror</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Genre</th>
+                <th>Horror</th>
+                <th>Live Actor</th>
+            </tr>
+        </thead>
+
+        <tbody id="rooms">
+
+        </tbody>
+    </table>
+
+    <h2>Escape Room bearbeiten</h2>
+
+    <div class="form">
+        <label for="roomId">ID:</label>
+        <input id="roomId" type="number">
+
+        <label for="roomName">Name:</label>
+        <input id="roomName" type="text">
+
+        <label for="roomGenre">Genre:</label>
+        <input id="roomGenre" type="text">
+
+        <label for="roomHorror">Horror (0/1):</label>
+        <input id="roomHorror" type="number" min="0" max="1">
+
+        <label for="roomLiveActor">Live Actor (0/1):</label>
+        <input id="roomLiveActor" type="number" min="0" max="1">
+
+        <div class="buttons">
+            <button id="addButton">Raum hinzufügen</button>
+            <button id="updateButton">Raum ändern</button>
+            <button id="deleteButton">Raum löschen</button>
+        </div>
+    </div>
+
+    <p id="message"></p>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
